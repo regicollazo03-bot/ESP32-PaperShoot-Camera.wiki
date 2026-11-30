@@ -20,8 +20,6 @@ Paper Shoot is designed to provide an open and documented electronic platform fo
 - Open hardware design files.
 - Technical documentation and downloadable resources.
 
-## Top Level
-<img width="1133" height="606" alt="image" src="https://github.com/user-attachments/assets/e2c0475c-5835-45fd-8aa4-4d5ba7bf620b" />
 
 ## Hardware Specifications
 
@@ -59,10 +57,5 @@ Explore the different sections of the project:
 - [[Firmware]]
 - [[Downloads]]
 
----
-
-## Open Hardware Philosophy
-
-Paper Shoot aims to encourage learning, experimentation, and collaboration by making its electronic design resources accessible to the maker and engineering community.
 
 
