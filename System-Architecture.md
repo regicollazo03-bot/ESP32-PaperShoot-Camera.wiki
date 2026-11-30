@@ -1,0 +1,160 @@
+
+# System Architecture
+
+## 1. Top-Level Architecture
+
+Paper Shoot is an open-source digital camera based on the ESP32-S3-WROOM-1U-N8R8 microcontroller and the OV2640 image sensor.
+
+The custom-designed PCB integrates the main processing unit, camera interface, power management circuitry, USB connectivity, and removable storage interface.
+
+The system is organized into the following functional blocks:
+
+- Main processing unit: ESP32-S3.
+- Image acquisition: OV2640 camera sensor.
+- Storage interface: microSD card connector.
+- Power management: DC-DC converter and voltage regulators.
+- User interface: Physical buttons and status LED.
+- External connectivity: USB-C connector.
+
+<img width="1108" height="572" alt="image" src="https://github.com/user-attachments/assets/89cdbe87-1c2f-4d35-ad0e-a504f8d19209" />
+
+## 2. Connection Diagram
+
+The ESP32-S3 communicates with the OV2640 through a parallel camera interface.
+
+The camera interface includes:
+
+| Signal | Function |
+|---|---|
+| CAM_SDA | Camera configuration data |
+| CAM_SCL | Camera configuration clock |
+| CAM_XCLK | Camera external clock |
+| CAM_PCLK | Pixel clock |
+| CAM_VSYNC | Vertical synchronization |
+| CAM_HREF | Horizontal reference |
+| CAM_D0–CAM_D9 | Image data signals |
+| CAM_RESET | Camera reset |
+| CAM_PWDN | Camera power-down control |
+
+The PCB also provides connections for the microSD interface, USB communication, and user controls.
+
+*Insert Detailed Connection Diagram here.*
+
+## 3. Power Supply Architecture
+
+The PCB supports two power input sources:
+
+- USB-C power input (USB_5V).
+- External battery input (BAT+).
+
+The power management circuit includes a TPS63001 DC-DC converter and additional voltage regulators.
+
+The schematic identifies the following power rails:
+
+| Power Rail | Purpose |
+|---|---|
+| USB_5V | USB power input |
+| BAT+ | Battery input |
+| SYS_IN | System power input |
+| 3V3 | Main 3.3 V supply |
+| CAM_2V8 | Camera supply |
+| CAM_1V3 | Camera supply |
+
+*Insert Power Supply Block Diagram here.*
+
+## 4. Peripherals
+
+The main peripheral interfaces identified in the design are:
+
+| Peripheral | Function |
+|---|---|
+| OV2640 | Digital image acquisition |
+| microSD interface | Removable storage |
+| USB-C | Power and USB connectivity |
+| Physical buttons | User interaction |
+| Status LED | Operating status indication |
+
+## 5. Main Interfaces and Couplings
+
+The system integrates several electrical and communication interfaces.
+
+| Interface | Components | Purpose |
+|---|---|---|
+| Camera control | ESP32-S3 / OV2640 | Sensor configuration |
+| Parallel camera bus | ESP32-S3 / OV2640 | Image data acquisition |
+| microSD interface | ESP32-S3 / microSD | Data storage |
+| USB | USB-C / ESP32-S3 | Connectivity and programming |
+| GPIO | ESP32-S3 / buttons and LED | User interaction |
+
+## 6. Software (SW)
+
+The project includes two development stages.
+
+### 6.1 Initial Prototype
+
+The initial proof of concept uses a computer webcam controlled through Python and OpenCV.
+
+The ESP32 communicates with the computer through a serial connection.
+
+Software technologies:
+
+- Python
+- OpenCV
+- PySerial
+- Arduino/C++
+
+### 6.2 Final Hardware Development
+
+The final implementation will use the ESP32-S3 and OV2640 directly, eliminating the dependency on the computer webcam for image acquisition.
+
+The firmware development is pending.
+
+## 7. Firmware (FW)
+
+### 7.1 Initial Prototype Firmware
+
+The initial ESP32 firmware implements:
+
+- Physical shutter button detection.
+- Button debouncing.
+- Serial command communication.
+- Status LED control.
+- Capture success and error indications.
+
+The firmware communicates with the Python application using serial commands.
+
+### 7.2 Final Camera Firmware
+
+The dedicated firmware for the ESP32-S3 and OV2640 has not yet been developed.
+
+Its implementation will include camera initialization, image acquisition, image storage, and system control.
+
+## 8. Main Functions
+
+The main intended functions of Paper Shoot are:
+
+- Digital image capture.
+- Camera sensor control.
+- Image data acquisition.
+- Removable storage through microSD.
+- User interaction through physical controls.
+- USB connectivity.
+
+These functions will be validated after hardware assembly and firmware integration.
+
+## 9. Main Connectors
+
+| Reference | Connector | Function |
+|---|---|---|
+| J1 | 24-pin FPC connector | Camera interface |
+| J2 | microSD card connector | Removable storage |
+| J3 | USB-C connector | USB connectivity and power |
+| J4 | 2-position connector | Battery input |
+
+## 10. Development Status
+
+The custom PCB design has been completed and is pending manufacturing.
+
+The initial proof of concept has demonstrated the interaction between an ESP32 and a computer-based camera application.
+
+The next stage involves manufacturing the PCB, integrating the OV2640, developing the dedicated firmware, and validating the complete system.
