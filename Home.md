@@ -65,4 +65,4 @@ Explore the different sections of the project:
 
 Paper Shoot aims to encourage learning, experimentation, and collaboration by making its electronic design resources accessible to the maker and engineering community.
 
-**Paper Shoot — Open Hardware. Open Knowledge. Open Creativity.**
+
