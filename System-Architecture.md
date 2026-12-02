@@ -16,7 +16,7 @@ The system is organized into the following functional blocks:
 - User interface: Physical buttons and status LED.
 - External connectivity: USB-C connector.
 
-<img width="1108" height="572" alt="image" src="https://github.com/user-attachments/assets/89cdbe87-1c2f-4d35-ad0e-a504f8d19209" />
+<img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/88240c3d-4ff1-4ced-83c7-bdf6b42c7d61" />
 
 ## 2. Connection Diagram
 
