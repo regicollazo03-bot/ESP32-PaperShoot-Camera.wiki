@@ -37,7 +37,7 @@ The camera interface includes:
 
 The PCB also provides connections for the microSD interface, USB communication, and user controls.
 
-<img width="1000" height="1024" alt="image" src="https://github.com/user-attachments/assets/8636436c-bc4b-46a3-9074-145ebd4d1126" />
+<img width="1000" height="800" alt="image" src="https://github.com/user-attachments/assets/8636436c-bc4b-46a3-9074-145ebd4d1126" />
 
 ## 3. Power Supply Architecture
 
@@ -59,7 +59,7 @@ The schematic identifies the following power rails:
 | CAM_2V8 | Camera supply |
 | CAM_1V3 | Camera supply |
 
-<img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/ed4d77cb-7cc7-4c6f-9107-77a1c84c7d96" />
+<img width="1774" height="500" alt="image" src="https://github.com/user-attachments/assets/ed4d77cb-7cc7-4c6f-9107-77a1c84c7d96" />
 
 ## 4. Peripherals
 
