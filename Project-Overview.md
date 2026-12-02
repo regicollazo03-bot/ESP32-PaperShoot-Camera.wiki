@@ -69,10 +69,5 @@ Paper Shoot is intended for:
 | Firmware integration | Pending |
 | Functional testing | Pending |
 
-## 8. Project Philosophy
-
-Paper Shoot aims to encourage learning, experimentation, and collaboration through open hardware development.
-
-By sharing its electronic design resources and technical documentation, the project seeks to make digital camera development more accessible to the engineering and maker community.
 
 
