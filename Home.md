@@ -1,6 +1,6 @@
 
 # Paper Shoot
-### Open Source Digital Camera
+## Open Source Digital Camera
 
 Welcome to **Paper Shoot**, an open-source digital camera project based on the ESP32-S3 microcontroller and OV2640 image sensor.
 
