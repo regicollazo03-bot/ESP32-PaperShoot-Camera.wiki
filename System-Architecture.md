@@ -16,8 +16,7 @@ The system is organized into the following functional blocks:
 - User interface: Physical buttons and status LED.
 - External connectivity: USB-C connector.
 
-<img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/88240c3d-4ff1-4ced-83c7-bdf6b42c7d61" />
-
+<img width="1220" height="590" alt="image" src="https://github.com/user-attachments/assets/56d83942-888e-4f78-9b30-9ba52319c8db" />
 ## 2. Connection Diagram
 
 The ESP32-S3 communicates with the OV2640 through a parallel camera interface.
