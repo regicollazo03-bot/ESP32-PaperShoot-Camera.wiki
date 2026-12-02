@@ -37,7 +37,7 @@ The camera interface includes:
 
 The PCB also provides connections for the microSD interface, USB communication, and user controls.
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/8636436c-bc4b-46a3-9074-145ebd4d1126" />
+<img width="1000" height="1024" alt="image" src="https://github.com/user-attachments/assets/8636436c-bc4b-46a3-9074-145ebd4d1126" />
 
 ## 3. Power Supply Architecture
 
