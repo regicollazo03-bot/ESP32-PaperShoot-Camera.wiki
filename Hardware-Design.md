@@ -12,7 +12,7 @@ The camera hardware is based on the ESP32-S3 microcontroller, an OV2640 camera m
 
 The complete electronic schematic, including the camera interface, power management, microSD interface, and user controls, is available below.
 
-[Altium Project](https://github.com/regicollazo03-bot/ESP32-PaperShoot-Camera/blob/main/Manufacturing/Camera_Files/Camera%20Files/Camara_digital/Camara_digital.PrjPcbStructure)
+[Schematic](https://github.com/regicollazo03-bot/ESP32-PaperShoot-Camera/blob/main/Manufacturing/Camera_Files/Camera%20Files/Camara_digital/CamaraDigital.SchDot)
 
 ## PCB Design
 
