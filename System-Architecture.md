@@ -105,24 +105,49 @@ Five assembled PCBs have been ordered from JLCPCB. Hardware integration and vali
 
 ## 7. Firmware (FW)
 
-### 7.1 Initial Prototype Firmware
+The firmware is developed using Arduino IDE for the ESP32-S3 microcontroller.
 
-The initial ESP32 firmware implements:
+### 7.1 Initial Proof of Concept
+
+The initial prototype used an ESP32 connected to a computer-based camera application developed in Python.
+
+The prototype demonstrated basic user interaction and serial communication between the microcontroller and the computer.
+
+Its main functions included:
 
 - Physical shutter button detection.
 - Button debouncing.
 - Serial command communication.
 - Status LED control.
-- Capture success and error indications.
+- Capture status and error indications.
 
-The firmware communicates with the Python application using serial commands.
+Image acquisition in this prototype was handled by the computer webcam and Python application.
 
-### 7.2 Final Camera Firmware
+### 7.2 Dedicated Camera Firmware
 
-The dedicated firmware for the ESP32-S3 and OV2640 has not yet been developed.
+A dedicated firmware has been developed for the final ESP32-S3 and OV2640 hardware architecture.
 
-Its implementation will include camera initialization, image acquisition, image storage, and system control.
+The firmware is organized into separate modules to improve code structure, readability, and maintenance.
 
+Its main software modules are:
+
+- Digital_Camera.ino: Main application and system coordination.
+- pins_config.h: Hardware pin assignments and configuration parameters.
+- camera_module.cpp / camera_module.h: Camera initialization and JPEG image capture.
+- storage.cpp / storage.h: microSD initialization and image file storage.
+- controls.cpp / controls.h: Physical button handling and status LED control.
+
+The implemented firmware includes the following functions:
+
+- OV2640 camera initialization.
+- JPEG image capture at UXGA resolution (1600 × 1200).
+- Image storage on a microSD card.
+- Physical shutter button control.
+- Capture mode selection.
+- Five-second self-timer mode.
+- LED status indication during system operation and image capture.
+
+The firmware has successfully compiled in Arduino IDE. Hardware integration and functional validation are pending until the assembled PCBs are received.
 ## 8. Main Functions
 
 The main intended functions of Paper Shoot are:
