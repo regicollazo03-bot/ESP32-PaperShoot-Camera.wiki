@@ -172,8 +172,17 @@ These functions will be validated after hardware assembly and firmware integrati
 
 ## 10. Development Status
 
-The custom PCB design has been completed and is pending manufacturing.
+The electronic design has been completed, and five assembled PCBs have been ordered from JLCPCB.
 
-The initial proof of concept has demonstrated the interaction between an ESP32 and a computer-based camera application.
+The dedicated firmware for the ESP32-S3 and OV2640 has been developed and successfully compiled in Arduino IDE.
 
-The next stage involves manufacturing the PCB, integrating the OV2640, developing the dedicated firmware, and validating the complete system.
+The project is currently awaiting hardware integration and validation.
+
+The next development activities include:
+
+- Receiving and inspecting the manufactured PCBs.
+- Verifying the power supply and voltage regulation stages.
+- Integrating and testing the OV2640 camera module.
+- Testing microSD initialization and image storage.
+- Validating the shutter button, mode selection button, and status LED.
+- Performing image capture and system-level functional tests.
