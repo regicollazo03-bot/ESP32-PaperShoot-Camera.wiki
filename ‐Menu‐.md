@@ -13,9 +13,6 @@
 - [[Bill of Materials and Cost]]
 - [[Firmware]]
 
-### Build & Testing
-
-- [[Assembly Guide]]
 
 ### Resources
 
