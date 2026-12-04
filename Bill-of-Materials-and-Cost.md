@@ -1,0 +1,1 @@
+https://github.com/regicollazo03-bot/ESP32-PaperShoot-Camera/blob/main/Manufacturing/Camara_digital.xlsx
