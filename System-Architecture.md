@@ -17,25 +17,32 @@ The system is organized into the following functional blocks:
 - External connectivity: USB-C connector.
 
 <img width="1220" height="500" alt="image" src="https://github.com/user-attachments/assets/56d83942-888e-4f78-9b30-9ba52319c8db" />
+
 ## 2. Connection Diagram
 
-The ESP32-S3 communicates with the OV2640 through a parallel camera interface.
+The ESP32-S3 communicates with the OV2640 image sensor through an 8-bit parallel Digital Video Port (DVP) interface. The camera also uses an SCCB interface for sensor configuration and dedicated synchronization signals for image acquisition.
 
-The camera interface includes:
+The main camera signals include:
 
-| Signal | Function |
-|---|---|
-| CAM_SDA | Camera configuration data |
-| CAM_SCL | Camera configuration clock |
-| CAM_XCLK | Camera external clock |
-| CAM_PCLK | Pixel clock |
-| CAM_VSYNC | Vertical synchronization |
-| CAM_HREF | Horizontal reference |
-| CAM_D0–CAM_D9 | Image data signals |
-| CAM_RESET | Camera reset |
-| CAM_PWDN | Camera power-down control |
+- CAM_SDA: Camera configuration data.
+- CAM_SCL: Camera configuration clock.
+- CAM_XCLK: External clock supplied to the camera.
+- CAM_PCLK: Pixel clock.
+- CAM_VSYNC: Vertical synchronization.
+- CAM_HREF: Horizontal reference signal.
+- CAM_D0–CAM_D7: Eight-bit image data bus.
+- CAM_RESET: Camera reset control.
+- CAM_PWDN: Camera power-down control.
 
-The PCB also provides connections for the microSD interface, USB communication, and user controls.
+The microSD card communicates with the ESP32-S3 through the SDMMC interface configured in 1-bit mode, using the following signals:
+
+- SD_CLK: Clock signal.
+- SD_CMD: Command signal.
+- SD_DAT0: Data signal.
+
+Additional GPIO connections are assigned to the physical shutter button, mode selection button, and status LED.
+
+The USB-C connector provides the board's USB connectivity and power input, according to the hardware design.
 
 <img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/8636436c-bc4b-46a3-9074-145ebd4d1126" />
 
