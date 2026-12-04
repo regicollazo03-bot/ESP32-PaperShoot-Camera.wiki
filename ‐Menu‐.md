@@ -16,9 +16,8 @@
 ### Build & Testing
 
 - [[Assembly Guide]]
-- [[Testing and Results]]
 
 ### Resources
 
 - [[Downloads]]
-- [[Contributing and License]]
+
