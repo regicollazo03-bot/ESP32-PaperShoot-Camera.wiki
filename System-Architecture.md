@@ -93,11 +93,15 @@ The system integrates several electrical and communication interfaces.
 | GPIO | ESP32-S3 / buttons and LED | User interaction |
 
 
-### 6 Final Hardware Development
+## 6. Final Hardware Development
 
-The final implementation will use the ESP32-S3 and OV2640 directly, eliminating the dependency on the computer webcam for image acquisition.
+The final hardware implementation is based on the ESP32-S3-WROOM-1U-N8R8 microcontroller and the OV2640 camera module, integrated into a custom-designed PCB.
 
-The firmware development is pending.
+Unlike the initial proof of concept, which relied on a computer webcam and a Python application, the final design is intended to perform image acquisition directly through the OV2640 sensor.
+
+The PCB design includes the camera interface, power management circuitry, USB-C connectivity, microSD storage interface, and physical user controls.
+
+Five assembled PCBs have been ordered from JLCPCB. Hardware integration and validation will take place once the manufactured boards are received.
 
 ## 7. Firmware (FW)
 
