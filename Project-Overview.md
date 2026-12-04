@@ -56,26 +56,26 @@ Paper Shoot is intended for:
 - Embedded systems programmers.
 - Open-source hardware communities.
 
-<html>
-<body>
-<!--StartFragment--><h2><span>7. Development Status</span></h2><p><span>The project has progressed from the initial hardware design to PCB manufacturing and firmware development.</span></p>
-Development Stage | Status
--- | --
-Project concept | Completed
-Component selection | Completed
-Electronic schematic | Completed
-PCB design | Completed
-PCB manufacturing | Ordered
-PCB assembly | Ordered
-Firmware structure and implementation | Completed (initial version)
-Firmware compilation | Successful
-Hardware integration | Pending
-Camera and microSD validation | Pending
-Functional testing | Pending
+## 7. Development Status
 
-<p><strong><span>Current Development Stage</span></strong></p><p><span>Five rigid PCBs with component assembly have been ordered from JLCPCB. The dedicated firmware for the ESP32-S3 and OV2640 has been developed and successfully compiled in Arduino IDE.</span></p><p><span>The next stage involves receiving the manufactured boards, integrating the camera module and microSD card, and performing hardware validation and functional testing.</span></p><!--EndFragment-->
-</body>
-</html>
+The project has progressed from the initial hardware design to PCB manufacturing and firmware development.
 
+- Project concept: Completed.
+- Component selection: Completed.
+- Electronic schematic: Completed.
+- PCB design: Completed.
+- PCB manufacturing: Ordered.
+- PCB assembly: Ordered.
+- Firmware implementation: Initial version completed.
+- Firmware compilation: Successful.
+- Hardware integration: Pending.
+- Camera and microSD validation: Pending.
+- Functional testing: Pending.
 
+### Current Development Stage
 
+Five rigid PCBs with component assembly have been ordered from JLCPCB.
+
+The dedicated firmware for the ESP32-S3 and OV2640 has been developed and successfully compiled in Arduino IDE.
+
+The next stage involves receiving the manufactured boards, integrating the camera module and microSD card, and performing hardware validation and functional testing.
