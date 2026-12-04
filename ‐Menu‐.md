@@ -16,5 +16,5 @@
 
 ### Resources
 
-- [[Downloads]]
+- [Downloads](https://github.com/regicollazo03-bot/ESP32-PaperShoot-Camera/tree/main)
 
