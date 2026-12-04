@@ -85,24 +85,8 @@ The system integrates several electrical and communication interfaces.
 | USB | USB-C / ESP32-S3 | Connectivity and programming |
 | GPIO | ESP32-S3 / buttons and LED | User interaction |
 
-## 6. Software (SW)
 
-The project includes two development stages.
-
-### 6.1 Initial Prototype
-
-The initial proof of concept uses a computer webcam controlled through Python and OpenCV.
-
-The ESP32 communicates with the computer through a serial connection.
-
-Software technologies:
-
-- Python
-- OpenCV
-- PySerial
-- Arduino/C++
-
-### 6.2 Final Hardware Development
+### 6 Final Hardware Development
 
 The final implementation will use the ESP32-S3 and OV2640 directly, eliminating the dependency on the computer webcam for image acquisition.
 
