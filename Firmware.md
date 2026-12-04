@@ -1,6 +1,6 @@
 <html>
 
-"C:\Users\regic\Documents\GitHub\ESP32-PaperShoot-Camera\Firmware\Digital_Camera"
+[Firmware/Digital_Camera](https://github.com/regicollazo03-bot/ESP32-PaperShoot-Camera/tree/main/Firmware/Digital_Camera)
 
 <body>
 <!--StartFragment--><h1><span>Digital Camera Firmware</span></h1><p><span>This directory contains the firmware developed for the Paper Shoot digital camera project, based on the ESP32-S3 microcontroller and the OV2640 camera module.</span></p><h2><span>Main Features</span></h2><ul><li><p><span>Image capture using the OV2640 camera.</span></p></li><li><p><span>JPEG image format with UXGA resolution (1600 × 1200).</span></p></li><li><p><span>Image storage on a microSD card using the SDMMC interface.</span></p></li><li><p><span>Physical shutter button.</span></p></li><li><p><span>Capture mode selection.</span></p></li><li><p><span>Five-second self-timer mode.</span></p></li><li><p><span>LED status indicator.</span></p></li></ul><h2><span>Project Structure</span></h2>
